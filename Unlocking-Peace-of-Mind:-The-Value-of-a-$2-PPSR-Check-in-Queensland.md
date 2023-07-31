@@ -6,7 +6,7 @@ Moreover, a $2 PPSR check provides transparency regarding the vehicle's legal st
 
 In addition to financial and legal aspects, a $2 PPSR check provides insights into the vehicle's history, including its repair records, odometer readings, and registration details. It helps you assess the vehicle's condition, verify its mileage, and ensure that the registration information matches the seller's claims. This knowledge empowers you to make an informed decision and negotiate a fair price based on the vehicle's true condition and history.
 
-Conducting a $2 PPSR check in Queensland is a cost-effective and convenient process. Various online platforms offer quick and comprehensive [PPSR check services](https://vinverify.com.au/ppsr-check/) for a nominal fee. This small investment is worth the peace of mind it provides, considering the potential risks and financial implications you could face without conducting the check.
+Conducting a $2 PPSR check in Queensland is a cost-effective and convenient process. Various online platforms offer quick and comprehensive [PPSR check services](https://medium.com/@anisinaus/make-sure-to-conduct-revs-check-for-queensland-qld-vehicles-fd31ddcac1d3) for a nominal fee. This small investment is worth the peace of mind it provides, considering the potential risks and financial implications you could face without conducting the check.
 
 To perform a $2 PPSR check, you will need the vehicle's identification number, typically the Vehicle Identification Number (VIN) or chassis number. This unique identifier allows you to access the relevant information stored in the PPSR database. Armed with this information, you can delve into the vehicle's history, uncover any potential issues, and make an informed decision.
 
